@@ -1,6 +1,8 @@
-// main.ts — news-image-20261125 entry.
-// Copies the pre-rendered front page (entry.png) into MAKEFUN_OUTPUT_DIR
-// after verifying it is a whole PNG inside the competition limits.
+// main.ts — news-image-20261125 entry, version 2.
+// Writes the pre-rendered front page (entry.png) into MAKEFUN_OUTPUT_DIR
+// after checking it is a whole PNG inside the competition limits.
+// The image path is resolved against this file, never against the working
+// directory, so the entry works wherever the grader runs it from.
 // No network, no randomness, no shell: only node built-ins.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { createHash } from "node:crypto";
